@@ -1,0 +1,10 @@
+{
+  "name": "gpt_pj-chat",
+  "version": "1.0.0",
+  "description": "실시간 다중 사용자 채팅 웹사이트",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check public/app.js"
+  }
+}

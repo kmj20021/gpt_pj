@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>실시간 채팅</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="chat-app">
+      <h1>실시간 다중 사용자 채팅</h1>
+
+      <section class="join-box">
+        <input id="nickname" type="text" maxlength="20" placeholder="닉네임 입력" />
+        <button id="joinBtn">입장</button>
+      </section>
+
+      <section id="messages" class="messages" aria-live="polite"></section>
+
+      <form id="chatForm" class="chat-form">
+        <input id="chatInput" type="text" maxlength="500" placeholder="메시지 입력" disabled />
+        <button type="submit" id="sendBtn" disabled>전송</button>
+      </form>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
